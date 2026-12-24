@@ -1,0 +1,4 @@
+interface:
+  display_name: "自动剪辑全流程 skill"
+  short_description: "从多段原片整理、静音粗剪到字幕、演示配画、成片导出与质量检查"
+  default_prompt: "用 $auto-edit-workflow 根据我提供的素材和交付要求剪辑视频，保留关键语义和操作过程，生成可回看的版本并说明检查结果。"
